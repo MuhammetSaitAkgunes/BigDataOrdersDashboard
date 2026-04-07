@@ -1,0 +1,27 @@
+﻿@{
+    Layout = null;
+}
+
+<!doctype html>
+<html class="no-js " lang="en">
+
+@await Component.InvokeAsync("_AdminLayoutHeadComponentPartial")
+
+<body class="theme-orange">
+<!-- Page Loader -->
+@await Component.InvokeAsync("_AdminLayoutPageLoaderComponentPartial")
+
+<!-- Top Bar -->
+@await Component.InvokeAsync("_AdminLayoutNavbarComponentPartial")
+
+<!-- Left Sidebar -->
+@await Component.InvokeAsync("_AdminLayoutSidebarComponentPartial")
+
+<br/>
+@RenderBody()
+
+<!-- Jquery Core Js -->
+@await Component.InvokeAsync("_AdminLayoutScriptsComponentPartial")
+
+</body>
+</html>

@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\html\assets\plugins\.DS_Store" />
+    <None Include="wwwroot\html\assets\plugins\bootstrap-select\.DS_Store" />
+    <None Include="wwwroot\html\assets\plugins\summernote\.DS_Store" />
+    <None Include="wwwroot\html\assets\plugins\tether\.DS_Store" />
+    <None Include="wwwroot\html\assets\plugins\tether\css\.DS_Store" />
+    <None Include="wwwroot\html\assets\plugins\tether\js\.DS_Store" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="9.0.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Requirements\" />
+  </ItemGroup>
+
+</Project>
